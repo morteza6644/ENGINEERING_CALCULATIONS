@@ -18,12 +18,12 @@
 ## Source and redistribution review
 
 - NIST occurrences reviewed as citations/links and engineering reference descriptions; no bulk NIST publication/database copy was identified in the HTML scan. Individual NIST products and third-party materials still require their own terms to be respected.
-- IAPWS occurrences include source citations, implemented formulations, and derived/reference property values. The reviewed file does not appear to contain a wholesale static reproduction of an IAPWS steam-table publication. IAPWS terms include attribution and a separate commercial-use condition; see `THIRD_PARTY_NOTICES.md`.
+- IAPWS occurrences include source citations, implemented formulations, and derived/reference property values. The reviewed file does not appear to contain a wholesale static reproduction of an IAPWS steam-table publication. IAPWS permission statements are release-specific. The reviewed cover pages for R6-95(2018) and SR6-08(2011) expressly allow publication in whole or in part in all countries with attribution. A separate IAPWS committee document describes individual-use permission and directs commercial-use inquiries to the relevant National Committee/IAPWS; it is not treated as a blanket term for every release. See `THIRD_PARTY_NOTICES.md`.
 - CoolProp is an optional external dependency and its runtime files are not bundled in this HTML. CoolProp is MIT-licensed; preserve its notice if those files are bundled later.
 
 ## Not claimed as completed
 
-- No legal opinion or definitive clearance of all rights/ownership is provided.
+- No legal opinion or definitive clearance of all rights/ownership is provided. Permission for each IAPWS-derived implementation/data item has not been independently matched to its exact source release and intended downstream commercial scope.
 - No GitHub push or repository mutation was performed.
 - A headless Chromium launch was attempted but timed out before producing a DOM snapshot; browser runtime testing is therefore **not passed / not verified**. Full browser interaction/regression testing of every module has not been completed. Static parsing and JavaScript syntax checks do not prove all calculations or UI workflows work correctly.
 - Engineering calculation validation remains module-specific; do not treat this publication audit as a full independent validation of every engineering equation.

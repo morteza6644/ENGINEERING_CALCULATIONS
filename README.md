@@ -16,7 +16,7 @@ This application is an engineering aid. Results depend on input quality, operati
 
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for source attributions and scope notes.
 
-**This package intentionally does not claim that every embedded method or third-party-derived dataset is covered by one blanket open-source license.** In particular, IAPWS-derived implementation/data are subject to the applicable IAPWS terms described in the notices. A project-wide permissive license should not be added until the rights and intended commercial-use scope of those portions have been confirmed.
+**This package intentionally does not claim that every embedded method or third-party-derived dataset is covered by one blanket open-source license.** In particular, IAPWS-derived implementation/data are subject to the applicable IAPWS terms described in the notices. IAPWS permission statements are release-specific: some releases expressly allow publication with attribution, while other products may have different terms. Do not assume one release permission applies to all IAPWS-derived content. A project-wide permissive license should not be added until the rights and intended downstream-use scope of all included portions have been confirmed.
 
 ## Release contents
 
